@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Alina Bun · Softest bun you will ever touch</title>
-<meta name="description" content="Order soft, golden buns made by hand in Malé, the morning you get them. Find Alina Bun on Instagram, TikTok and Facebook.">
+<meta name="description" content="Order soft, golden buns made by hand in Malé, baked twice a day: ready at 10 AM and 4 PM. Find Alina Bun on Instagram, TikTok and Facebook.">
 <meta name="theme-color" content="#3B2417">
 <link rel="canonical" href="https://links.alinabun.com/">
 <meta property="og:type" content="website">
@@ -255,6 +255,10 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
 .chip { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; font-size: 13.5px; font-weight: 650; font-variant-numeric: tabular-nums; background: rgba(var(--dr), .08); }
 .bun[data-tone="dark"] .chip { background: rgba(var(--mb), .13); }
 .chip.hot { background: var(--golden-crust); color: var(--dark-roast); } /* dark on golden: 4.6:1 */
+.chip.new { background: var(--dark-roast); color: var(--milk-bun); text-transform: uppercase; letter-spacing: .06em; }
+.bun[data-tone="dark"] .chip.new { background: var(--milk-bun); color: var(--dark-roast); }
+.bun.is-new { box-shadow: 0 0 0 3px var(--golden-crust), 0 26px 50px -34px rgba(var(--dr), .55); }
+.more { margin-top: 8px; font-size: 14px; font-weight: 650; }
 
 /* From our kitchen: tap-through clips, like stories */
 .kitchen { margin-top: 26px; padding: 56px 0 72px; background: var(--dark-roast); color: var(--milk-bun); border-radius: var(--sheet) var(--sheet) 0 0; }
@@ -370,7 +374,7 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
       <span class="line"><span style="--i:1">you will</span></span>
       <span class="line"><span style="--i:2"><em>ever touch.</em></span></span>
     </h1>
-    <p class="live fade-in" data-live><span class="dot" aria-hidden="true"></span><span class="live-lines" data-live-text><span>Made by hand, the morning you get them</span></span></p>
+    <p class="live fade-in" data-live><span class="dot" aria-hidden="true"></span><span class="live-lines" data-live-text><span>Made by hand, baked at 10 AM and 4 PM</span></span></p>
   </div>
 </header>
 
@@ -423,6 +427,15 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
       <p>Go on, give one a squish.</p>
     </div>
     <div class="rail" data-buns>
+      <article class="bun is-new" data-bun="beef" data-tone="white">
+        <div class="stage"><div class="plate" aria-hidden="true"></div>
+          <div class="photo"><picture><source type="image/avif" srcset="assets/img/beef-plate-480.avif"><img src="assets/img/beef-plate-480.jpg" width="480" height="452" alt="Beef buns with baked cheese on top, on a cream plate" loading="lazy" decoding="async"></picture></div>
+        </div>
+        <h3>Beef</h3>
+        <p class="desc">Seasoned beef inside, under a golden cap of baked cheese.</p>
+        <a class="more" href="https://alinabun.com/buns/beef/" data-track="bun-beef">More about it</a>
+        <p class="chips"></p>
+      </article>
       <article class="bun" data-bun="tuna" data-tone="glaze">
         <div class="stage"><div class="plate" aria-hidden="true"></div>
           <button class="squish" type="button" aria-label="Give the tuna bun a squish"><span class="sq"><picture><source type="image/avif" srcset="assets/img/cut-tuna-400.avif"><img src="assets/img/cut-tuna-400.webp" width="400" height="400" alt="A golden tuna bun, flecked with chilli" loading="lazy" decoding="async"></picture></span></button>
@@ -430,6 +443,7 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
         </div>
         <h3>Tuna</h3>
         <p class="desc">Savoury and properly filled, under a glossy glaze flecked with chilli.</p>
+        <a class="more" href="https://alinabun.com/buns/tuna/" data-track="bun-tuna">More about it</a>
         <p class="chips"></p>
       </article>
       <article class="bun" data-bun="cream" data-tone="white">
@@ -438,6 +452,7 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
         </div>
         <h3>Cream</h3>
         <p class="desc">Soft and sweet, with a golden swirl baked into the top.</p>
+        <a class="more" href="https://alinabun.com/buns/cream/" data-track="bun-cream">More about it</a>
         <p class="chips"></p>
       </article>
       <article class="bun" data-bun="sesame" data-tone="glaze">
@@ -446,6 +461,7 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
         </div>
         <h3>Sesame</h3>
         <p class="desc">A soft knot of dough, glazed and scattered with sesame.</p>
+        <a class="more" href="https://alinabun.com/buns/sesame/" data-track="bun-sesame">More about it</a>
         <p class="chips"></p>
       </article>
       <article class="bun" data-bun="chocolate" data-tone="dark">
@@ -454,6 +470,16 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
         </div>
         <h3>Chocolate</h3>
         <p class="desc">Criss-crossed with chocolate on top, and chocolate all the way through.</p>
+        <a class="more" href="https://alinabun.com/buns/chocolate/" data-track="bun-chocolate">More about it</a>
+        <p class="chips"></p>
+      </article>
+      <article class="bun" data-bun="sausage" data-tone="glaze">
+        <div class="stage"><div class="plate" aria-hidden="true"></div>
+          <div class="photo"><picture><source type="image/avif" srcset="assets/img/sausage-tray-480.avif"><img src="assets/img/sausage-tray-480.jpg" width="480" height="480" alt="Two braided sausage buns with sweetcorn and a creamy drizzle" loading="lazy" decoding="async"></picture></div>
+        </div>
+        <h3>Cheese Sausage</h3>
+        <p class="desc">A braided bun with sausage and sweetcorn, a creamy drizzle and a pinch of chilli.</p>
+        <a class="more" href="https://alinabun.com/buns/cheese-sausage/" data-track="bun-sausage">More about it</a>
         <p class="chips"></p>
       </article>
       <article class="bun" data-bun="lava-creme-cheese" data-tone="white">
@@ -462,6 +488,16 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
         </div>
         <h3>Lava Creme Cheese</h3>
         <p class="desc">Only available for pre-order.</p>
+        <a class="more" href="https://alinabun.com/buns/lava-creme-cheese/" data-track="bun-lava-creme-cheese">More about it</a>
+        <p class="chips"></p>
+      </article>
+      <article class="bun" data-bun="cheesy-beef-pockets" data-tone="glaze">
+        <div class="stage"><div class="plate" aria-hidden="true"></div>
+          <div class="photo"><picture><source type="image/avif" srcset="assets/img/beef-pockets-480.avif"><img src="assets/img/beef-pockets-480.jpg" width="480" height="480" alt="A beef pocket held open: spiced minced beef, peppers and cheese inside" loading="lazy" decoding="async"></picture></div>
+        </div>
+        <h3>Cheesy Beef Pockets</h3>
+        <p class="desc">Golden pockets packed with spiced minced beef, peppers and cheese.</p>
+        <a class="more" href="https://alinabun.com/buns/cheesy-beef-pockets/" data-track="bun-cheesy-beef-pockets">More about it</a>
         <p class="chips"></p>
       </article>
     </div>
@@ -789,6 +825,8 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
       if (p.description) $(".desc", card).textContent = p.description;
       const chips = $(".chips", card);
       chips.replaceChildren(chip(mvr(p.price_mvr)));
+      card.classList.toggle("is-new", !!p.is_new); // the store admin's "New" badge
+      if (p.is_new) chips.prepend(chip("New", "new"));
       if (extra) {
         const n = extra.products[p.id] ?? 0;
         chips.append(chip(n ? `${n} left ${when}` : `Sold out ${when}`, n ? "hot" : ""));

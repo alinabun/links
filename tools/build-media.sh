@@ -56,7 +56,7 @@ videos() {
 
 images() {
   # Photos the main site already made (AVIF 480 wide); a 480-wide JPEG beside each for older phones.
-  for p in flowers-cream oven beach-cream beach-chocolate ixora-tuna box-cream-hand sesame-top; do
+  for p in flowers-cream oven beach-cream beach-chocolate ixora-tuna box-cream-hand sesame-top beef-plate sausage-tray beef-pockets; do
     cp "$WEB/$p-480.avif" assets/img/
     ffmpeg -v error -y -i "$WEB/$p-960.jpg" -vf "scale=480:-2:flags=lanczos" -q:v 7 "assets/img/$p-480.jpg"
   done
