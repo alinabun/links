@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Alina Bun · Softest bun you will ever touch</title>
-<meta name="description" content="Order soft, golden buns made by hand in Malé, baked twice a day: ready at 10 AM and 4 PM. Find Alina Bun on Instagram, TikTok and Facebook.">
+<meta name="description" content="Order soft, golden buns made by hand in Malé, baked twice a day: ready at 8 AM and 4 PM. Find Alina Bun on Instagram, TikTok and Facebook.">
 <meta name="theme-color" content="#3B2417">
 <link rel="canonical" href="https://links.alinabun.com/">
 <meta property="og:type" content="website">
@@ -374,7 +374,7 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
       <span class="line"><span style="--i:1">you will</span></span>
       <span class="line"><span style="--i:2"><em>ever touch.</em></span></span>
     </h1>
-    <p class="live fade-in" data-live><span class="dot" aria-hidden="true"></span><span class="live-lines" data-live-text><span>Made by hand, baked at 10 AM and 4 PM</span></span></p>
+    <p class="live fade-in" data-live><span class="dot" aria-hidden="true"></span><span class="live-lines" data-live-text><span>Made by hand, baked at 8 AM and 4 PM</span></span></p>
   </div>
 </header>
 
@@ -386,7 +386,7 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
     </a>
     <p class="note">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
-      <span data-fees>We deliver in Malé and Hulhumalé, or to your boat. Pickup is free.</span>
+      <span data-fees>We deliver by gaadiya in Malé, Hulhumalé and Hulhulé, or to your boat. Pickup is free.</span>
     </p>
 
     <nav class="links" aria-label="Alina Bun elsewhere">
@@ -744,10 +744,10 @@ h2 em { font-weight: 480; color: var(--golden-crust); }
       for (const a of $$("[data-dm]")) a.href = `https://ig.me/m/${h}`;
       for (const el of $$("[data-ig-handle]")) el.textContent = `@${d.instagram}`;
     }
-    if (d.delivery_fee_male_mvr && d.delivery_fee_outside_male_mvr) {
+    if (d.delivery_fee_hulhule_mvr) {
       const min = d.delivery_min_buns > 1 ? ` from ${d.delivery_min_buns} buns` : "";
       $("[data-fees]").textContent =
-        `Delivery${min}: ${mvr(d.delivery_fee_male_mvr)} in Malé, ${mvr(d.delivery_fee_outside_male_mvr)} to Hulhumalé. Pickup is free.`;
+        `Delivery by gaadiya${min}: ${mvr(d.delivery_fee_male_mvr)} in Malé, ${mvr(d.delivery_fee_outside_male_mvr)} to Hulhumalé, ${mvr(d.delivery_fee_hulhule_mvr)} to Hulhulé. Pickup is free. Open 8 AM to 11 PM.`;
     }
   }
 
